@@ -1,6 +1,6 @@
 # Daily Training Diary – Applied AI
 
-**Training period:** 22 June 2026 – 24 July 2026 (Monday to Friday; Saturdays and Sundays off)
+**Training period:** 22 June 2026 – 24 July 2026 (Monday to Friday;)
 **Domain:** Applied Artificial Intelligence
 **Project:** MedGuard Sentinel – Continuous Biometric Security System for Medical Workstations
 **Trainee:** [Your Name] | **Organisation:** [Company Name]
